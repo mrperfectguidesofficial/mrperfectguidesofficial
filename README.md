@@ -16,3 +16,4 @@ This project is designed to...
 
 ## License
 MIT License
+![Project Screenshot](images/screenshot.png)
