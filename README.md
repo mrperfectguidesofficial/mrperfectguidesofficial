@@ -123,15 +123,8 @@ DEVELOPMENT FOCUS
 ---
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mrperfectguidesofficial&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mrperfectguidesofficial&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
   <img src="https://streak-stats.demolab.com?user=mrperfectguidesofficial&theme=tokyonight&hide_border=true" width="80%"/>
 </p>
-
-CONNECT WITH ME
 
 <p align="center">
   <a href="https://www.linkedin.com/in/mrperfectguidesofficial" title="LinkedIn" style="text-decoration: none; border: none;">
