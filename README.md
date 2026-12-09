@@ -120,27 +120,33 @@ DEVELOPMENT FOCUS
 - Mobile-First Development
 - Business Automation
 
+---
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mrperfectguidesofficial&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mrperfectguidesofficial&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=mrperfectguidesofficial&theme=tokyonight&hide_border=true" width="80%"/>
+</p>
+
 CONNECT WITH ME
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/mrperfectguidesofficial" title="LinkedIn">
-    <img src="https://cdn.simpleicons.org/linkedin/white" alt="LinkedIn" width="22" height="22"
-         style="width:22px;height:22px;padding:11px;border-radius:50%;background-color:#0A66C2;vertical-align:middle;" />
+  <a href="https://www.linkedin.com/in/mrperfectguidesofficial" title="LinkedIn" style="text-decoration: none; border: none;">
+    <img src="https://img.icons8.com/ios-filled/50/ffffff/linkedin.png" alt="LinkedIn" width="22" height="22"
+         style="width:22px;height:22px;padding:11px;border-radius:50%;background-color:#0A66C2;vertical-align:middle;border:none;" />
   </a>
   &nbsp;&nbsp;
-  <a href="https://www.instagram.com/mrperfectguidesofficial" title="Instagram">
-    <img src="https://cdn.simpleicons.org/instagram/white" alt="Instagram" width="22" height="22"
-         style="width:22px;height:22px;padding:11px;border-radius:50%;background-color:#E4405F;vertical-align:middle;" />
+  <a href="https://www.instagram.com/mrperfectguidesofficial" title="Instagram" style="text-decoration: none; border: none;">
+    <img src="https://img.icons8.com/ios-filled/50/ffffff/instagram-new.png" alt="Instagram" width="22" height="22"
+         style="width:22px;height:22px;padding:11px;border-radius:50%;background-color:#E4405F;vertical-align:middle;border:none;" />
   </a>
   &nbsp;&nbsp;
-  <a href="https://x.com/mrperfectguides" title="X">
-    <img src="https://cdn.simpleicons.org/x/white" alt="X" width="22" height="22"
-         style="width:22px;height:22px;padding:11px;border-radius:50%;background-color:#24292F;vertical-align:middle;" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://github.com/mrperfectguidesofficial" title="GitHub">
-    <img src="https://cdn.simpleicons.org/github/white" alt="GitHub" width="22" height="22"
-         style="width:22px;height:22px;padding:11px;border-radius:50%;background-color:#333333;vertical-align:middle;" />
+  <a href="https://x.com/mrperfectguides" title="X" style="text-decoration: none; border: none;">
+    <img src="https://img.icons8.com/ios-filled/50/ffffff/twitterx.png" alt="X" width="22" height="22"
+         style="width:22px;height:22px;padding:11px;border-radius:50%;background-color:#24292F;vertical-align:middle;border:none;" />
   </a>
 </p>
 
