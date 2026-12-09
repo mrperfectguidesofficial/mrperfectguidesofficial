@@ -1,8 +1,6 @@
 MR PERFECT
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0d0d1a&height=180&section=header&text=MR%20PERFECT&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=45&desc=Developer%20%7C%20Digital%20Creator&descAlignY=70&descSize=17" width="100%" />
-</p><p align="center">
   <b>Building Digital Products, Platforms & Creative Solutions.</b>
 </p><p align="center">
   <a href="https://mrperfect.in">
@@ -112,30 +110,22 @@ CONNECT WITH ME
 
 <p align="center">
   <a href="https://www.linkedin.com/in/mrperfectguidesofficial">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" height="32" alt="LinkedIn"/>
+    <img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="40" alt="LinkedIn"/>
   </a>
-  &nbsp;&nbsp;
+  &nbsp;&nbsp;&nbsp;
   <a href="https://www.instagram.com/mrperfectguidesofficial">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" height="32" alt="Instagram"/>
+    <img src="https://cdn.simpleicons.org/instagram/E4405F" width="40" alt="Instagram"/>
   </a>
-  &nbsp;&nbsp;
+  &nbsp;&nbsp;&nbsp;
   <a href="https://x.com/mrperfectguides">
-    <img src="https://img.shields.io/badge/X-24292F?style=flat-square&logo=x&logoColor=white" height="32" alt="X"/>
+    <img src="https://cdn.simpleicons.org/x/FFFFFF" width="40" alt="X"/>
   </a>
-  &nbsp;&nbsp;
+  &nbsp;&nbsp;&nbsp;
   <a href="https://github.com/mrperfectguidesofficial">
-    <img src="https://img.shields.io/badge/GitHub-333333?style=flat-square&logo=github&logoColor=white" height="32" alt="GitHub"/>
+    <img src="https://cdn.simpleicons.org/github/FFFFFF" width="40" alt="GitHub"/>
   </a>
 </p><p align="center">
   <a href="mailto:mrperfectguide.in@gmail.com">
     <img src="https://img.shields.io/badge/mrperfectguide.in%40gmail.com-334155?style=flat-square&logo=gmail&logoColor=white" />
   </a>
 </p>---
-
-<p align="center">
-  <b>MR PERFECT</b>
-  <br/>
-  <i>Turning Ideas Into Digital Reality.</i>
-  <br/><br/>
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0d0d1a&height=70&section=footer"/>
-</p>
