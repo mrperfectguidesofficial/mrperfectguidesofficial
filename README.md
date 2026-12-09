@@ -110,22 +110,22 @@ CONNECT WITH ME
 
 <p align="center">
   <a href="https://www.linkedin.com/in/mrperfectguidesofficial">
-    <img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="40" alt="LinkedIn"/>
+    <img src="https://img.shields.io/badge/●-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&label=" alt="LinkedIn"/>
   </a>
-  &nbsp;&nbsp;&nbsp;
+  &nbsp;&nbsp;
   <a href="https://www.instagram.com/mrperfectguidesofficial">
-    <img src="https://cdn.simpleicons.org/instagram/E4405F" width="40" alt="Instagram"/>
+    <img src="https://img.shields.io/badge/●-E4405F?style=for-the-badge&logo=instagram&logoColor=white&label=" alt="Instagram"/>
   </a>
-  &nbsp;&nbsp;&nbsp;
+  &nbsp;&nbsp;
   <a href="https://x.com/mrperfectguides">
-    <img src="https://cdn.simpleicons.org/x/FFFFFF" width="40" alt="X"/>
+    <img src="https://img.shields.io/badge/●-24292F?style=for-the-badge&logo=x&logoColor=white&label=" alt="X"/>
   </a>
-  &nbsp;&nbsp;&nbsp;
+  &nbsp;&nbsp;
   <a href="https://github.com/mrperfectguidesofficial">
-    <img src="https://cdn.simpleicons.org/github/FFFFFF" width="40" alt="GitHub"/>
+    <img src="https://img.shields.io/badge/●-333333?style=for-the-badge&logo=github&logoColor=white&label=" alt="GitHub"/>
   </a>
 </p><p align="center">
   <a href="mailto:mrperfectguide.in@gmail.com">
     <img src="https://img.shields.io/badge/mrperfectguide.in%40gmail.com-334155?style=flat-square&logo=gmail&logoColor=white" />
   </a>
-</p>---
+</p>
