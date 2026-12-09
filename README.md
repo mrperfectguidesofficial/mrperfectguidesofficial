@@ -6,12 +6,9 @@ MR PERFECT
   <b>Building Digital Products, Platforms & Creative Solutions.</b>
 </p><p align="center">
   <a href="https://mrperfect.in">
-    <img src="https://img.shields.io/badge/MY%20WEBSITE-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" />
+    <img src="https://img.shields.io/badge/MR%20PERFECT-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" />
   </a>
 </p><p align="center">
-  <a href="https://mrperfect.in">
-    <img src="https://img.shields.io/badge/MR%20Perfect-7C3AED?style=for-the-badge" />
-  </a>
   <a href="https://kalma.mrperfect.in">
     <img src="https://img.shields.io/badge/Kalma-0891B2?style=for-the-badge" />
   </a>
@@ -115,23 +112,23 @@ CONNECT WITH ME
 
 <p align="center">
   <a href="https://www.linkedin.com/in/mrperfectguidesofficial">
-    <img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="40" alt="LinkedIn"/>
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" height="32" alt="LinkedIn"/>
   </a>
-  &nbsp;&nbsp;&nbsp;
+  &nbsp;&nbsp;
   <a href="https://www.instagram.com/mrperfectguidesofficial">
-    <img src="https://cdn.simpleicons.org/instagram/E4405F" width="40" alt="Instagram"/>
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" height="32" alt="Instagram"/>
   </a>
-  &nbsp;&nbsp;&nbsp;
+  &nbsp;&nbsp;
   <a href="https://x.com/mrperfectguides">
-    <img src="https://cdn.simpleicons.org/x/FFFFFF" width="40" alt="X"/>
+    <img src="https://img.shields.io/badge/X-24292F?style=flat-square&logo=x&logoColor=white" height="32" alt="X"/>
   </a>
-  &nbsp;&nbsp;&nbsp;
+  &nbsp;&nbsp;
   <a href="https://github.com/mrperfectguidesofficial">
-    <img src="https://cdn.simpleicons.org/github/FFFFFF" width="40" alt="GitHub"/>
+    <img src="https://img.shields.io/badge/GitHub-333333?style=flat-square&logo=github&logoColor=white" height="32" alt="GitHub"/>
   </a>
 </p><p align="center">
   <a href="mailto:mrperfectguide.in@gmail.com">
-    <img src="https://img.shields.io/badge/Email-mrperfectguide.in%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/mrperfectguide.in%40gmail.com-334155?style=flat-square&logo=gmail&logoColor=white" />
   </a>
 </p>---
 
