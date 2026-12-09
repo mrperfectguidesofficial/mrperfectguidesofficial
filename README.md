@@ -1,12 +1,18 @@
-MR PERFECT
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0d0d1a&height=180&section=header&text=MR%20PERFECT&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=45&desc=Developer%20%7C%20Digital%20Creator&descAlignY=70&descSize=17" width="100%" />
+</p>
 
 <p align="center">
   <b>Building Digital Products, Platforms & Creative Solutions.</b>
-</p><p align="center">
+</p>
+
+<p align="center">
   <a href="https://mrperfect.in">
     <img src="https://img.shields.io/badge/MR%20PERFECT-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" />
   </a>
-</p><p align="center">
+</p>
+
+<p align="center">
   <a href="https://kalma.mrperfect.in">
     <img src="https://img.shields.io/badge/Kalma-0891B2?style=for-the-badge" />
   </a>
@@ -19,7 +25,9 @@ MR PERFECT
   <a href="https://flexima.vercel.app">
     <img src="https://img.shields.io/badge/Flexima-DB2777?style=for-the-badge" />
   </a>
-</p>---
+</p>
+
+---
 
 ABOUT ME
 
@@ -44,15 +52,21 @@ Languages & Frontend
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=html,css,js,tailwind" />
-</p>Backend & Database
+</p>
+
+Backend & Database
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=nodejs,express,firebase" />
-</p>AI & Development Tools
+</p>
+
+AI & Development Tools
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=python,git,github,vscode,vercel" />
-</p>Cloud & Integrations
+</p>
+
+Cloud & Integrations
 
 - Firebase Authentication
 - Cloud Firestore
@@ -109,23 +123,35 @@ DEVELOPMENT FOCUS
 CONNECT WITH ME
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/mrperfectguidesofficial">
-    <img src="https://img.shields.io/badge/●-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&label=" alt="LinkedIn"/>
+  <a href="https://www.linkedin.com/in/mrperfectguidesofficial" title="LinkedIn">
+    <img src="https://cdn.simpleicons.org/linkedin/white" alt="LinkedIn" width="22" height="22"
+         style="width:22px;height:22px;padding:11px;border-radius:50%;background-color:#0A66C2;vertical-align:middle;" />
   </a>
   &nbsp;&nbsp;
-  <a href="https://www.instagram.com/mrperfectguidesofficial">
-    <img src="https://img.shields.io/badge/●-E4405F?style=for-the-badge&logo=instagram&logoColor=white&label=" alt="Instagram"/>
+  <a href="https://www.instagram.com/mrperfectguidesofficial" title="Instagram">
+    <img src="https://cdn.simpleicons.org/instagram/white" alt="Instagram" width="22" height="22"
+         style="width:22px;height:22px;padding:11px;border-radius:50%;background-color:#E4405F;vertical-align:middle;" />
   </a>
   &nbsp;&nbsp;
-  <a href="https://x.com/mrperfectguides">
-    <img src="https://img.shields.io/badge/●-24292F?style=for-the-badge&logo=x&logoColor=white&label=" alt="X"/>
+  <a href="https://x.com/mrperfectguides" title="X">
+    <img src="https://cdn.simpleicons.org/x/white" alt="X" width="22" height="22"
+         style="width:22px;height:22px;padding:11px;border-radius:50%;background-color:#24292F;vertical-align:middle;" />
   </a>
   &nbsp;&nbsp;
-  <a href="https://github.com/mrperfectguidesofficial">
-    <img src="https://img.shields.io/badge/●-333333?style=for-the-badge&logo=github&logoColor=white&label=" alt="GitHub"/>
+  <a href="https://github.com/mrperfectguidesofficial" title="GitHub">
+    <img src="https://cdn.simpleicons.org/github/white" alt="GitHub" width="22" height="22"
+         style="width:22px;height:22px;padding:11px;border-radius:50%;background-color:#333333;vertical-align:middle;" />
   </a>
-</p><p align="center">
+</p>
+
+<p align="center">
   <a href="mailto:mrperfectguide.in@gmail.com">
     <img src="https://img.shields.io/badge/mrperfectguide.in%40gmail.com-334155?style=flat-square&logo=gmail&logoColor=white" />
   </a>
+</p>
+
+---
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0d0d1a&height=70&section=footer"/>
 </p>
