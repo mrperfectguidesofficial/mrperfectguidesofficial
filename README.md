@@ -6,11 +6,23 @@ MR PERFECT
   <b>Building Digital Products, Platforms & Creative Solutions.</b>
 </p><p align="center">
   <a href="https://mrperfect.in">
-    <img src="https://img.shields.io/badge/VISIT%20WEBSITE-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" />
+    <img src="https://img.shields.io/badge/MY%20WEBSITE-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" />
   </a>
 </p><p align="center">
-  <a href="mailto:mrperfectguide.in@gmail.com">
-    mrperfectguide.in@gmail.com
+  <a href="https://mrperfect.in">
+    <img src="https://img.shields.io/badge/MR%20Perfect-7C3AED?style=for-the-badge" />
+  </a>
+  <a href="https://kalma.mrperfect.in">
+    <img src="https://img.shields.io/badge/Kalma-0891B2?style=for-the-badge" />
+  </a>
+  <a href="https://kit.mrperfect.in">
+    <img src="https://img.shields.io/badge/Kit-16A34A?style=for-the-badge" />
+  </a>
+  <a href="https://xerocut.blogspot.com">
+    <img src="https://img.shields.io/badge/XeroCut-EA580C?style=for-the-badge" />
+  </a>
+  <a href="https://flexima.vercel.app">
+    <img src="https://img.shields.io/badge/Flexima-DB2777?style=for-the-badge" />
   </a>
 </p>---
 
@@ -82,35 +94,13 @@ A gaming platform with game collections, categories, and dynamic game management
 
 AI Chatbot Builder
 
-A platform concept for creating customized AI assistants with configurable instructions and AI integrations.
+A platform for creating customized AI assistants with configurable instructions and AI integrations.
 
 MR Perfect
 
 A portfolio and client management platform featuring project showcases, dynamic pricing, AI assistance, and an administrative dashboard.
 
-OTHER PROJECTS
-
-<p align="center">
-  <a href="https://mrperfect.in">
-    <img src="https://img.shields.io/badge/MR%20Perfect-7C3AED?style=for-the-badge" />
-  </a>
-  &nbsp;
-  <a href="https://kalma.mrperfect.in">
-    <img src="https://img.shields.io/badge/Kalma-0891B2?style=for-the-badge" />
-  </a>
-  &nbsp;
-  <a href="https://kit.mrperfect.in">
-    <img src="https://img.shields.io/badge/Kit-16A34A?style=for-the-badge" />
-  </a>
-  &nbsp;
-  <a href="https://xerocut.blogspot.com">
-    <img src="https://img.shields.io/badge/XeroCut-EA580C?style=for-the-badge" />
-  </a>
-  &nbsp;
-  <a href="https://flexima.vercel.app">
-    <img src="https://img.shields.io/badge/Flexima-DB2777?style=for-the-badge" />
-  </a>
-</p>DEVELOPMENT FOCUS
+DEVELOPMENT FOCUS
 
 - Responsive UI/UX Design
 - Dynamic Web Applications
@@ -125,19 +115,23 @@ CONNECT WITH ME
 
 <p align="center">
   <a href="https://www.linkedin.com/in/mrperfectguidesofficial">
-    <img src="https://cdn.jsdelivr.net/npm/simple-icons@v13/icons/linkedin.svg" width="38" alt="LinkedIn"/>
+    <img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="40" alt="LinkedIn"/>
   </a>
-  &nbsp;&nbsp;
+  &nbsp;&nbsp;&nbsp;
   <a href="https://www.instagram.com/mrperfectguidesofficial">
-    <img src="https://cdn.simpleicons.org/instagram/E4405F" width="38" alt="Instagram"/>
+    <img src="https://cdn.simpleicons.org/instagram/E4405F" width="40" alt="Instagram"/>
   </a>
-  &nbsp;&nbsp;
+  &nbsp;&nbsp;&nbsp;
   <a href="https://x.com/mrperfectguides">
-    <img src="https://cdn.simpleicons.org/x/FFFFFF" width="38" alt="X"/>
+    <img src="https://cdn.simpleicons.org/x/FFFFFF" width="40" alt="X"/>
   </a>
-  &nbsp;&nbsp;
+  &nbsp;&nbsp;&nbsp;
   <a href="https://github.com/mrperfectguidesofficial">
-    <img src="https://cdn.simpleicons.org/github/FFFFFF" width="38" alt="GitHub"/>
+    <img src="https://cdn.simpleicons.org/github/FFFFFF" width="40" alt="GitHub"/>
+  </a>
+</p><p align="center">
+  <a href="mailto:mrperfectguide.in@gmail.com">
+    <img src="https://img.shields.io/badge/Email-mrperfectguide.in%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" />
   </a>
 </p>---
 
