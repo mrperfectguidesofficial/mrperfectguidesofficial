@@ -4,7 +4,17 @@ MR PERFECT
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0d0d1a&height=180&section=header&text=MR%20PERFECT&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=45&desc=Developer%20%7C%20Digital%20Creator&descAlignY=70&descSize=17" width="100%" />
 </p><p align="center">
   <b>Building Digital Products, Platforms & Creative Solutions.</b>
-</p>ABOUT ME
+</p><p align="center">
+  <a href="https://mrperfect.in">
+    <img src="https://img.shields.io/badge/VISIT%20WEBSITE-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
+</p><p align="center">
+  <a href="mailto:mrperfectguide.in@gmail.com">
+    mrperfectguide.in@gmail.com
+  </a>
+</p>---
+
+ABOUT ME
 
 I'm a developer and digital creator working on web applications, digital platforms, automation tools, and technology-driven projects.
 
@@ -44,26 +54,62 @@ Languages & Frontend
 - REST APIs
 - Cloudinary
 
-PROJECTS
+WHAT I'VE BEEN BUILDING
 
-Project| Description
-SocialApp| Social Networking Platform
-All X World| Digital App Store Ecosystem
-HMB| Personal & Business Management System
-Tournament Manager| Tournament Payout & Record System
-WebKit| Digital Tools Collection
-All X Gaming| Gaming Platform
-AI Chatbot Builder| Custom AI Assistant Platform
-MR Perfect| Portfolio & Client Management
+SocialApp
+
+A social networking application with user profiles, posts, media sharing, likes, comments, following, messaging, stories, and administrative management.
+
+All X World
+
+A digital app store with application listings, downloads, ratings, likes, dislikes, and admin management.
+
+HMB
+
+A personal and business financial management system for tracking expenses, profit distribution, savings, backups, and business finances.
+
+Tournament Manager
+
+A tournament payout and record management system with custom calculations, monthly records, image attachments, and JSON exports.
+
+WebKit
+
+A collection of digital tools with a Firebase-powered tool management system.
+
+All X Gaming
+
+A gaming platform with game collections, categories, and dynamic game management.
+
+AI Chatbot Builder
+
+A platform concept for creating customized AI assistants with configurable instructions and AI integrations.
+
+MR Perfect
+
+A portfolio and client management platform featuring project showcases, dynamic pricing, AI assistance, and an administrative dashboard.
 
 OTHER PROJECTS
 
 <p align="center">
-  <a href="https://mrperfect.in"><img src="https://img.shields.io/badge/MR%20Perfect-0d0d1a?style=for-the-badge&logoColor=white"/></a>
-  <a href="https://kalma.mrperfect.in"><img src="https://img.shields.io/badge/Kalma-0d0d1a?style=for-the-badge&logoColor=white"/></a>
-  <a href="https://kit.mrperfect.in"><img src="https://img.shields.io/badge/Kit-0d0d1a?style=for-the-badge&logoColor=white"/></a>
-  <a href="https://xerocut.blogspot.com"><img src="https://img.shields.io/badge/XeroCut-0d0d1a?style=for-the-badge&logoColor=white"/></a>
-  <a href="https://flexima.vercel.app"><img src="https://img.shields.io/badge/Flexima-0d0d1a?style=for-the-badge&logoColor=white"/></a>
+  <a href="https://mrperfect.in">
+    <img src="https://img.shields.io/badge/MR%20Perfect-7C3AED?style=for-the-badge" />
+  </a>
+  &nbsp;
+  <a href="https://kalma.mrperfect.in">
+    <img src="https://img.shields.io/badge/Kalma-0891B2?style=for-the-badge" />
+  </a>
+  &nbsp;
+  <a href="https://kit.mrperfect.in">
+    <img src="https://img.shields.io/badge/Kit-16A34A?style=for-the-badge" />
+  </a>
+  &nbsp;
+  <a href="https://xerocut.blogspot.com">
+    <img src="https://img.shields.io/badge/XeroCut-EA580C?style=for-the-badge" />
+  </a>
+  &nbsp;
+  <a href="https://flexima.vercel.app">
+    <img src="https://img.shields.io/badge/Flexima-DB2777?style=for-the-badge" />
+  </a>
 </p>DEVELOPMENT FOCUS
 
 - Responsive UI/UX Design
@@ -79,7 +125,7 @@ CONNECT WITH ME
 
 <p align="center">
   <a href="https://www.linkedin.com/in/mrperfectguidesofficial">
-    <img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="38" alt="LinkedIn"/>
+    <img src="https://cdn.jsdelivr.net/npm/simple-icons@v13/icons/linkedin.svg" width="38" alt="LinkedIn"/>
   </a>
   &nbsp;&nbsp;
   <a href="https://www.instagram.com/mrperfectguidesofficial">
@@ -90,16 +136,8 @@ CONNECT WITH ME
     <img src="https://cdn.simpleicons.org/x/FFFFFF" width="38" alt="X"/>
   </a>
   &nbsp;&nbsp;
-  <a href="https://mrperfect.in">
-    <img src="https://cdn.simpleicons.org/googlechrome/4285F4" width="38" alt="Website"/>
-  </a>
-  &nbsp;&nbsp;
   <a href="https://github.com/mrperfectguidesofficial">
     <img src="https://cdn.simpleicons.org/github/FFFFFF" width="38" alt="GitHub"/>
-  </a>
-</p><p align="center">
-  <a href="mailto:mrperfectguide.in@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-7c3aed?style=flat-square&logo=gmail&logoColor=white"/>
   </a>
 </p>---
 
